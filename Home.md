@@ -10,7 +10,7 @@ The following tree represents the current structure of Spyder master repo. The b
 :open_file_folder: [spyder-ide/spyder.git](https://github.com/spyder-ide/spyder)  <br>
 ├── [binder](#binder)  <br>
 ├── [continuous_integration](#continuous_integration) ··· *Scripts for continuous integration*  <br>
-├── [external-deps/spyder-kernels](#spyder-kernels) ····················· *Copies of external libraries*  <br>
+├── [external-deps/spyder-kernels](#external-deps/spyder-kernels) ····················· *Copies of external libraries*  <br>
 ├── [img_src](#img_src) ····························· *Images and other artwork*  <br>
 ├── [requirements](#requirements) ····················· *Copies of external libraries*  <br>
 ├── [rope_profiling](#rope_profiling)  <br>
@@ -31,33 +31,15 @@ The following tree represents the current structure of Spyder master repo. The b
 │&nbsp;&nbsp;&nbsp;&nbsp;└── [workers](#workers) ······················· *TODO:*  <br>
 ├── [tools](#tools) ················· *External plugin*  <br>
 
-## app_example
+## binder
 TODO:
-
-## conda.recipe
-This folder contains files necessary for building the conda package for installing Spyder. See [Conda build recipes](http://conda.pydata.org/docs/building/recipe.html) for more information.
 
 ## continuous_integration
 After every commit, Spyder is built automatically and the tests are run. The required scripts reside in this directory. We use two platforms: [AppVeyor](https://ci.appveyor.com/project/ccordoba12/spyder) (for Windows) and [Travis](https://travis-ci.org/spyder-ide/spyder/) (for Linux).
 
-## doc
-As the name suggests this is the folder where the documentation of the project resides. 
 
-The documentation is written in [reStructuredText](http://docutils.sourceforge.net/rst.html) (.rst) and is parsed using [Sphinx](http://sphinx-doc.org/).
+## external-deps/spyder-kernels
 
-The documentation is hosted in [Python Hosted](https://pythonhosted.org/spyder/).
-
-## external-py2
-Spyder makes use of external python libraries, such as [pyflakes](https://github.com/pyflakes/pyflakes/), [rope](http://rope.sourceforge.net/), [pep8](https://github.com/jcrocholl/pep8) and a modified version of the [conda_api](https://github.com/conda/conda-api). When Spyder runs from a Python 2 interpreter, the `external-py2` folder is added to the `PATH`. 
-
-The modules saved here must be compatible with Python 2.
-
-## external-py3
-Spyder makes use of external python libraries, such as [pyflakes](https://github.com/pyflakes/pyflakes/), [rope](http://rope.sourceforge.net/), [pep8](https://github.com/jcrocholl/pep8) and a modified version of the [conda_api](https://github.com/conda/conda-api). When Spyder runs from a Python 3 interpreter, the `external-py3` folder is added to the `PATH`. 
-
-The modules saved here must be compatible with Python 3.
-
-**Note: Even if the same module works with both Python 2 and Python 3, it must be copied inside both `external-py2` and `external-py3` folders.**
 
 ## img_src
 This folder holds the editable and rendered versions of images and art for the Spyder project.
@@ -70,22 +52,20 @@ TODO:
 ## scripts
 TODO:
 
-## spyder_xxx
-These are external plugins which are distributed with Spyder. External plugins are similar to normal [plugins](#plugins) but live outside the main spyderlib module. See [[User plugins]] and [[Writing plugins]] for more information from a user's and developer's perspective, respectively.
 
-## spyderlib
+## spyder
 This is the actual main module of Spyder.
 
-The name `spyderlib` was originally chosen due to the existence of another project named "spyder." However, this folder is soon to be renamed to `spyder`.
+Earlier this folder was originally named `spyderlib` due to the existence of another project named "spyder". However, now it has been renamed to `spyder`  
+
+### api
+This contains the entry point for the Spyder application and also the logic for restarting the application.
 
 ### app
 This contains the entry point for the Spyder application and also the logic for restarting the application.
 
 ### config
 This folder contains files to do with handling the user configuration. The configuration is divided in sections which correspond to the plugins. In the rest of the code, the object containing the configuration data is called `CONF`. Read the note at the bottom of `main.py` if you want to change, add or remove a configuration setting. 
-
-### defaults
-The files present here are used to cleanly update user configuration options from Spyder versions previous to 2.3.
 
 ### fonts
 TODO:
@@ -115,6 +95,13 @@ The following plugins are defined in Python files with the same name:
 - `ProjectExplorer` (for browsing the current project)
 - `VariableExplorer` (for browsing and editing variables)
 - `WorkingDirectory` (the widget in the toolbar which displays the working directory)
+
+### preferences
+This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
+
+### tests
+This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
+
 
 ### utils
 This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
