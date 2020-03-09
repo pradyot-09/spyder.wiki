@@ -10,9 +10,10 @@ The following tree represents the current structure of Spyder master repo. The b
 :open_file_folder: [spyder-ide/spyder.git](https://github.com/spyder-ide/spyder)  <br>
 ├── [binder](#binder)  <br>
 ├── [continuous_integration](#continuous_integration) ··· *Scripts for continuous integration*  <br>
-├── [external-deps/spyder-kernels](#external-deps/spyder-kernels) ····················· *Copies of external libraries*  <br>
+├── [external-deps/spyder-kernels](#spyder-kernels)  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [spyder-kernels](#spyder-kernels) ······························ *Jupyter kernels for the Spyder console*  <br>
 ├── [img_src](#img_src) ····························· *Images and other artwork*  <br>
-├── [requirements](#requirements) ····················· *Copies of external libraries*  <br>
+├── [requirements](#requirements) ····················· *version requirements of components/libraries specified*  <br>
 ├── [rope_profiling](#rope_profiling)  <br>
 ├── [scripts](#scripts)  <br>
 ├── [spyder](#spyder) ··························· *Main library*  <br>
@@ -23,35 +24,31 @@ The following tree represents the current structure of Spyder master repo. The b
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [images](#images) ······················· *Images for various components*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [locale](#locale) ························· *Translations*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [plugins](#plugins) ······················· *Main components of Spyder*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [preferences](#preferences) ······················· *Preference dialogue with for Spyder*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [preferences](#preferences) ······················· *Preference dialogue with user for Spyder*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [tests](#tests) ·······················<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [utils](#utils) ····························· *Utility functions*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [widgets](#widgets) ······················ *GUI elements*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [windows](#windows) ····················· *ICO format images of spyder for Windows*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;└── [workers](#workers) ······················· *checks for new releases*  <br>
-├── [tools](#tools) ················· *External plugin*  <br>
+├── [tools](#tools) ················· *scripts for external tools*  <br>
 
 ## binder
-TODO:
+[Binder](https://mybinder.org/) files for setting up environment.
 
 ## continuous_integration
 After every commit, Spyder is built automatically and the tests are run. The required scripts reside in this directory. We use two platforms: [AppVeyor](https://ci.appveyor.com/project/ccordoba12/spyder) (for Windows) and [Travis](https://travis-ci.org/spyder-ide/spyder/) (for Linux).
 
 
-## external-deps/spyder-kernels
+## spyder-kernels
+Package that provides Jupyter kernels for use with the consoles of Spyder, the Scientific Python Development Environment.
 
+##requirements
+Contains text files specifying required versions of components/libraries for building the environment.
 
 ## img_src
 This folder holds the editable and rendered versions of images and art for the Spyder project.
 
 Included files: Official icons, main logo, and some screenshots.
-
-## rope_profiling
-TODO:
-
-## scripts
-TODO:
-
 
 ## spyder
 This is the actual main module of Spyder.
