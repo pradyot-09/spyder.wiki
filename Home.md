@@ -16,19 +16,19 @@ The following tree represents the current structure of Spyder master repo. The b
 ├── [rope_profiling](#rope_profiling)  <br>
 ├── [scripts](#scripts)  <br>
 ├── [spyder](#spyder) ··························· *Main library*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [api](#api) ······························ *Entry point for (re)starting*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [api](#api) ······························ *All the component API's*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [app](#app) ······························ *Entry point for (re)starting*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [config](#config) ·························· *User configuration*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [fonts](#fonts) ···························· *TODO:*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [images](#images) ······················· *TODO:*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [fonts](#fonts) ···························· *Spline Font Database for Spyder font*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [images](#images) ······················· *Images for various components*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [locale](#locale) ························· *Translations*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [plugins](#plugins) ······················· *Main components of Spyder*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [preferences](#preferences) ······················· *Main components of Spyder*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [tests](#tests) ······················· *Main components of Spyder*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [preferences](#preferences) ······················· *Preference dialogue with for Spyder*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [tests](#tests) ·······················<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [utils](#utils) ····························· *Utility functions*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [widgets](#widgets) ······················ *GUI elements*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;├── [windows](#windows) ····················· *TODO:*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;└── [workers](#workers) ······················· *TODO:*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;├── [windows](#windows) ····················· *ICO format images of spyder for Windows*  <br>
+│&nbsp;&nbsp;&nbsp;&nbsp;└── [workers](#workers) ······················· *checks for new releases*  <br>
 ├── [tools](#tools) ················· *External plugin*  <br>
 
 ## binder
@@ -68,7 +68,7 @@ This folder contains the entry point for the Spyder application and also the log
 This folder contains files to do with handling the user configuration. The configuration is divided in sections which correspond to the plugins. Read the note at the bottom of `main.py` if you want to change, add or remove a configuration setting. 
 
 ### fonts
-TODO:
+Contains Spline Font Database for Spyder font. 
 
 ### images
 This folder contains all the images used in components like editor, editor and GUI in general.
@@ -100,10 +100,6 @@ Also contains external plugins such as profiler, pylint, io_dcm and io_hdf5.
 ### preferences
 This folder contains code files responsible for dialogue with user to set preferences/configuration of the environment.
 
-### tests
-This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
-
-
 ### utils
 This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
 
@@ -112,7 +108,7 @@ These are widgets (Graphical User Interface elements) that are used in Spyder. I
 
 
 ### windows
-TODO:
+Contains ICO format images of spyder for Windows.
 
 ### workers
-TODO:
+Worker that checks for releases using either the Anaconda default channels or the Github Releases page without blocking the Spyder user interface, in case of connection issues.
