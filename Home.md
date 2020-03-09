@@ -9,7 +9,6 @@ The following tree represents the current structure of Spyder master repo. The b
 
 :open_file_folder: [spyder-ide/spyder.git](https://github.com/spyder-ide/spyder)  <br>
 ├── [binder](#binder)  <br>
-
 ├── [continuous_integration](#continuous_integration) ··· *Scripts for continuous integration*  <br>
 ├── [external-deps/spyder-kernels](#spyder-kernels) ····················· *Copies of external libraries*  <br>
 ├── [img_src](#img_src) ····························· *Images and other artwork*  <br>
@@ -28,8 +27,6 @@ The following tree represents the current structure of Spyder master repo. The b
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [tests](#tests) ······················· *Main components of Spyder*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [utils](#utils) ····························· *Utility functions*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [widgets](#widgets) ······················ *GUI elements*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;├── [externalshell](#externalshell) ······· *TODO:*  <br>
-│&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;└── [sourcecode](#sourcecode) ········· *Code editor widget, Syntax highlighting*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;├── [windows](#windows) ····················· *TODO:*  <br>
 │&nbsp;&nbsp;&nbsp;&nbsp;└── [workers](#workers) ······················· *TODO:*  <br>
 ├── [tools](#tools) ················· *External plugin*  <br>
