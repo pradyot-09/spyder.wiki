@@ -59,22 +59,22 @@ This is the actual main module of Spyder.
 Earlier this folder was originally named `spyderlib` due to the existence of another project named "spyder". However, now it has been renamed to `spyder`  
 
 ### api
-This contains the entry point for the Spyder application and also the logic for restarting the application.
+This folder contains API's for editor, panel, manager, plugins etc.
 
 ### app
-This contains the entry point for the Spyder application and also the logic for restarting the application.
+This folder contains the entry point for the Spyder application and also the logic for restarting the application.
 
 ### config
-This folder contains files to do with handling the user configuration. The configuration is divided in sections which correspond to the plugins. In the rest of the code, the object containing the configuration data is called `CONF`. Read the note at the bottom of `main.py` if you want to change, add or remove a configuration setting. 
+This folder contains files to do with handling the user configuration. The configuration is divided in sections which correspond to the plugins. Read the note at the bottom of `main.py` if you want to change, add or remove a configuration setting. 
 
 ### fonts
 TODO:
 
 ### images
-TODO:
+This folder contains all the images used in components like editor, editor and GUI in general.
 
 ### locale 
-The translations of the interface for Spyder are stored in this folder. Currently Spyder has translations available for Spanish (es), French (fr), Brazilian Portuguese (pt_BR) and Russian (ru).
+The translations of the interface for Spyder are stored in this folder. Currently Spyder has translations available for Brazilian Portuguese (pt_BR), Chinese (zh_CN), French (fr), German (de), Hungarian (hu), Japenese (ja), Spanish (es), Polish (pl), Russian (ru).
 
 If you would like to have Spyder translated to a new language please drop us a line on the [public chat](https://gitter.im/spyder-ide/public).
 
@@ -85,19 +85,20 @@ The following plugins are defined in Python files with the same name:
 - `Console` (the internal console)
 - `Editor` (the code editor)
 - `Explorer` (the file and directory explorer)
-- `ExternalConsole` (external console; to be refactored with IPythonConsole at time of writing)
 - `FindInFiles` (the "find in files" tool)
 - `Help` (the object inspector, for viewing docstrings)
-- `HistoryLog` (the history log)
-- `IPythonConsole` (IPython console; to be refactored with ExternalConsole at time of writing)
+- `History` (the history log)
+- `IPythonConsole` (IPython console)
 - `OnlineHelp` (uses pydoc to generate online help from docstrings)
 - `OutlineExplorer` (displays the outline of files)
-- `ProjectExplorer` (for browsing the current project)
+- `Projects` (for browsing the current project)
 - `VariableExplorer` (for browsing and editing variables)
 - `WorkingDirectory` (the widget in the toolbar which displays the working directory)
 
+Also contains external plugins such as profiler, pylint, io_dcm and io_hdf5.
+
 ### preferences
-This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
+This folder contains code files responsible for dialogue with user to set preferences/configuration of the environment.
 
 ### tests
 This is the location of many common use functions or helpers that make Spyder work and developed in a more consistent way.
@@ -109,11 +110,6 @@ This is the location of many common use functions or helpers that make Spyder wo
 ### widgets
 These are widgets (Graphical User Interface elements) that are used in Spyder. It should be possible to use these widgets outside Spyder. Ideally, each file when run will display the corresponding widget. Widgets can be embedded in plugins defined in the [plugins](#plugins) folder, which are responsible for connecting the widgets together into a coherent application (namely Spyder).
 
-#### externalshell
-TODO:
-
-#### sourcecode
-TODO:
 
 ### windows
 TODO:
